@@ -14,7 +14,7 @@ class VerifySubscriberEmailService < ApplicationService
 
   def initialize(address, govuk_account_session: nil)
     super()
-    @address = address
+    @address = address.to_s.strip.downcase
     @govuk_account_session = govuk_account_session
   end
 
