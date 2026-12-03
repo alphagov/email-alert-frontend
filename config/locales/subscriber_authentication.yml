@@ -27,11 +27,12 @@ en:
     check_email:
       heading: "Check your inbox"
       description_html: |
-        <p class="govuk-body">We’ve sent an email to <strong>%{address}</strong></p>
+        <p class="govuk-body">If we have an account for <strong>%{address}</strong>, we’ve sent you an email.</p>
         <p class="govuk-body">Click the link in the email to confirm your email address.</p>
         <p class="govuk-body">The link will stop working after 7 days.</p>
       delay_title: Not received an email?
       delay_html: |
+        <p>Check that you entered your email address correctly.</p>
         <p>Emails sometimes take a few minutes to arrive.</p>
         <p>If you do not receive an email soon, check your spam or junk folder.</p>
         <p>If this does not work, <a class="govuk-link govuk-link--no-visited-state" href="https://www.gov.uk/contact/govuk">contact GOV.UK</a> for help.</p>
@@ -39,12 +40,3 @@ en:
       heading: You have a GOV.UK One Login
       description: Sign in to see and manage your GOV.UK emails.
       continue: Sign in to your GOV.UK One Login
-    no_subscriber:
-      heading: You’re not subscribed to emails about updates to GOV.UK
-      description_html: "You’re not currently getting emails about updates to GOV.UK at this email address: <strong>%{email}</strong>"
-      retry_link_text: Try a different email address
-      how_to_get_updates_heading: How to get emails about updates to GOV.UK
-      how_to_get_updates_description_html: |
-        <p class="govuk-body">Some GOV.UK pages have a link to ‘get emails’.</p>
-        <p class="govuk-body">You can use that link to subscribe to pages or topics you’re interested in.</p>
-      how_to_get_updates_link_text: Go to the GOV.UK homepage
