@@ -27,7 +27,7 @@ class SubscriberAuthenticationController < ApplicationController
   rescue VerifySubscriberEmailService::RatelimitExceededError
     head :too_many_requests
   rescue GdsApi::HTTPNotFound
-    render :no_subscriber, email: @address
+    render :check_email
   end
 
   def process_sign_in_token

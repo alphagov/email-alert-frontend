@@ -84,8 +84,8 @@ RSpec.describe SubscriberAuthenticationController do
         post :verify, params: { address: subscriber_address }
       end
 
-      it "renders no_subscriber header" do
-        expect(response.body).to include(I18n.t!("subscriber_authentication.no_subscriber.heading"))
+      it "renders a check your email message" do
+        expect(response.body).to include(I18n.t!("subscriber_authentication.check_email.heading"))
       end
     end
 
@@ -95,7 +95,7 @@ RSpec.describe SubscriberAuthenticationController do
         stub_email_alert_api_sends_subscriber_verification_email(subscriber_id, subscriber_address)
       end
 
-      it "renders a message" do
+      it "renders a check your email message" do
         post :verify, params: { address: subscriber_address }
         expect(response.body).to include(I18n.t!("subscriber_authentication.check_email.heading"))
       end

@@ -18,6 +18,14 @@ RSpec.describe VerifySubscriberEmailService do
       stub_account_api_match_user_by_email_does_not_exist(email: address)
     end
 
+    it "normalises the address used for rate limiting" do
+      address = "  Foo@BAR.com  "
+
+      expect(rate_limiter).to receive(:add).with("foo@bar.com")
+
+      described_class.call(address)
+    end
+
     it "increments a rate limiter for the address" do
       expect(rate_limiter).to receive(:add).with(address)
       described_class.call(address)
