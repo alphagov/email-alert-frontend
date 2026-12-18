@@ -2,6 +2,7 @@ tmp
 log
 /node_modules
 yarn-error.log
+.yarn/install-state.gz
 /public/assets
 /app/assets/builds/*
 !/app/assets/builds/.keep
